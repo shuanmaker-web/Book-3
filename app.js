@@ -86,14 +86,14 @@ const cardId = (wid, type) => `${type}:${wid}`; // type = 'mcq' | 'spell' (each 
    older days) and bumped live. S.daily[..].correct (both banks together) is still written exactly as before. */
 function noteDay(ts, bank, ok, cat) { if (!ok || !bank) return; const k = dayKey(new Date(ts)), m = S.byDay.get(k) || {}; m[bank] = (m[bank] || 0) + 1; if (cat) m[bank + '|' + cat] = (m[bank + '|' + cat] || 0) + 1; S.byDay.set(k, m); }
 const correctOn = (k, bank = curBank()) => S.byDay.get(k)?.[bank] || 0;
-/* 星星日曆:龍騰 = 當天「選擇題、拼字、短文、單句」四項各答對 20 題才亮最高那顆星(有答對任何一題 = 一顆);其他單字庫維持總數 > 20 題。 */
+/* 星星日曆:龍騰 = 當天「選擇題、拼字、短文、單句」四項各答對 10 題才亮最高那顆星(有答對任何一題 = 一顆);其他單字庫維持總數 > 20 題。 */
 const STAR_CATS = [['mcq', '選'], ['spell', '拼'], ['passage', '短'], ['sentence', '單']];
 const bankName = (b = curBank()) => banks().find(x => x.id === b)?.name;
 const fourCats = (b = curBank()) => bankName(b) === '龍騰';
 const catOn = (k, c, b = curBank()) => S.byDay.get(k)?.[b + '|' + c] || 0;
 function starLv(k, b = curBank()) {
   const n = correctOn(k, b); if (n < 5) return 0; // under 5 correct = no star
-  return fourCats(b) ? (STAR_CATS.every(([c]) => catOn(k, c, b) >= 20) ? 2 : 1) : (n > 20 ? 2 : 1);
+  return fourCats(b) ? (STAR_CATS.every(([c]) => catOn(k, c, b) >= 10) ? 2 : 1) : (n > 20 ? 2 : 1);
 }
 const starTip = (k, b = curBank()) => fourCats(b) ? STAR_CATS.map(([c, t]) => t + catOn(k, c, b)).join(' ') : correctOn(k, b);
 // 「已學」= answered in BOTH multiple choice and spelling.
@@ -370,7 +370,7 @@ function renderProgress() {
     for (let i = nd - 1; i >= 0; i--) { const k = dayKey(new Date(Date.now() - i * DAY)); cells.push(starCell(k, starTip(k), '', starLv(k))); }
   }
   const sIcon = (cls, lv) => starCell('', null, cls, lv).replace(' title=""', '');
-  const legend = fourCats() ? [[sIcon('f'), '不到 5 題 / 未到'], [sIcon('', 1), '答對 5 題以上'], [sIcon('', 2), '選擇題、拼字、短文、單句各答對 20 題']] : [[sIcon('f'), '不到 5 題 / 未到'], [sIcon('', 1), '答對 5–20 題'], [sIcon('', 2), '答對 20 題以上']];
+  const legend = fourCats() ? [[sIcon('f'), '不到 5 題 / 未到'], [sIcon('', 1), '答對 5 題以上'], [sIcon('', 2), '選擇題、拼字、短文、單句各答對 10 題']] : [[sIcon('f'), '不到 5 題 / 未到'], [sIcon('', 1), '答對 5–20 題'], [sIcon('', 2), '答對 20 題以上']];
   if (toExam) legend.push([sIcon('today', 0), '今天'], [sIcon('exday'), `${esc(S.settings.examName || '考試')}日`]);
   const legendHtml = `<div class="star-legend">${legend.map(([ic, t]) => `<div class="sl">${ic}<span>${t}</span></div>`).join('')}</div>`;
   html += `<section class="card"><div class="row between"><h2>${calTitle}</h2><div class="row" style="gap:8px">${examLine()}</div></div><div class="heat">${cells.join('')}</div>${legendHtml}</section></div>`;
