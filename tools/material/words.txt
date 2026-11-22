@@ -565,3 +565,150 @@ sprain | vt. / n. | 扭傷 | Paula tripped on her shoelaces and sprained her ank
 dive | vi. & n. | 跳水;暴跌 | Global markets took a dive last night after the election results. | 選舉結果出爐後,全球市場昨晚大跌。
 violet | n. & adj. | 紫羅蘭 & 紫羅蘭色的 | Violets are my grandmother’s favorite flowers. | 紫羅蘭是我奶奶最愛的花。
 steam | n. / vi. & vt. | 水蒸氣 & 蒸煮（食物） | Steam engines were developed in the 18th century. | 蒸汽機是在十八世紀發展出來的。
+# 核單 Level 3 Unit 21–24(來源:老師提供的課本照片,2026-11-22)。只收有編號的主字(沒編號的小框字不收);
+# 詞性、中文、例句、例句中文都照課本原樣;一個字有多個例句時由 Claude 挑一句(以能看出字義、適合挖空為準)。
+# bravery 的例句在照片中被折頁蓋住一段,「led him to」是 Claude 依中文「促使他」補的,請老師對照課本確認。
+@unit 21 Unit 21
+luggage | n. | 行李 | Don’t forget to claim your luggage before you leave the airport. | 在你離開機場前,別忘了領取行李。
+excellence | n. | 傑出,優異 | Professor Burton is well-known for his academic excellence. | 波頓教授因其學術優異表現廣為人知。
+spoil | vi. / vt. | （食物）腐敗 & 寵壞;破壞 | You will spoil your children if you give them whatever they want. | 如果小孩要什麼就給什麼,你會把他們寵壞的。
+novelist | n. | 小說家 | Ken was just an average Joe until he wrote the book. He is a famous novelist now. | 在寫那本書之前,肯不過是個無名小卒。他現在可是位名小說家了。
+invent | vt. | 發明;捏造（= make up） | Some people claim that Bell didn’t invent the telephone. | 某些人主張電話不是貝爾發明的。
+cheerful | a. | 愉快的 | Ruth can speak in a cheerful tone even when she is really mad. | 即使茹絲很生氣,她還是可以用愉快的語調說話。
+gossip | n. & vi. | 八卦,閒言閒語 & 聊八卦 | My friend Ruby always keeps me up to date with the latest gossip about celebrities. | 我的朋友露比總是會告訴我最新的名人八卦。
+dump | vt. & n. | 丟棄,隨意扔;甩,分手 & 垃圾集中處 | The police finally found the stolen car, which had been dumped near the beach. | 警方最後尋獲了這輛失竊的車子,它被丟棄在海灘附近。
+dairy | n. | 乳酪業 | Dairy products, such as cheese and butter, are produced from milk. | 像是起司和奶油等的酪農產品,是由牛奶做成的。
+jar | n. | 罐（尤指玻璃罐） | I bought a jar of peanut butter at the supermarket. | 我在超市買了一罐花生醬。
+sticky | a. | 黏的;（天氣）溼熱的 | I was sweating like a pig because it was hot and sticky. | 因為天氣又溼熱又黏,我流了滿身大汗。
+advanced | a. | 先進的;進階的;年高的 | This digital camera is the most advanced model on the market. | 這臺數位相機是市面上最先進的機種。
+bacon | n. | 培根 | A typical English breakfast includes eggs, bacon, sausages, baked beans, and a cup of tea. | 典型的英式早餐包括蛋、培根、香腸、烤豆跟一杯茶。
+bait | n. & vt. | 餌 & 設誘餌 | The con artist used a small amount of money as bait to cheat the old man out of all his life savings. | 這名金光黨用一小筆錢做餌,把老翁的畢生積蓄全騙走了。
+beast | n. | 野獸;凶殘的人 | The power of reason is believed to be the chief difference between man and beasts. | 理性被認為是人跟獸的主要區別。
+berry | n. | 莓,果子 | Tom picked some berries from that bush and popped them into his mouth. | 湯姆從樹叢裡採了一些果子塞進嘴裡。
+best-seller | n. | 暢銷貨（尤指書） | The writer’s latest novel has been a best-seller for over 20 weeks. | 該作家最新出版的小說二十多週以來都很暢銷。
+pancake | n. | 煎餅 | Can I have some of your pancakes? I’m starving. | 我可以吃點你的煎餅嗎?我好餓喔。
+brake | n. & vi. | 煞車,制動器 & 煞車 | Wendy braked to avoid hitting a stray dog. | 溫蒂煞車以避免撞到流浪狗。
+bud | n. & vi. | 芽,花苞 & 發苞,結苞 | The roses in my backyard are in bud. | 我後院的玫瑰結苞了。
+yolk | n. | 蛋黃 | An egg is made up of the yolk and the white. | 蛋是由蛋黃和蛋白所組成。
+buffet | n. & vt. | 自助餐 & 打擊 | It’s an all-you-can-eat buffet, so take whatever you want and pig out! | 這是吃到飽的自助吧,所以想吃什麼儘管拿,吃個痛快吧!
+bump | vi. & n. | 衝撞 & 腫塊;隆起之處;重擊 | I bumped into an old friend of mine on the street last night. | 我昨晚在街上巧遇老友。
+carpenter | n. | 木匠 | A few carpenters were hired by the government to reconstruct the temple. | 政府僱用了幾名木匠進行寺廟的重建工作。
+chat | vi. & n. | 聊天,閒談 | We had a good time chatting over dinner last night. | 我們昨晚吃晚餐邊吃邊聊很愉快。
+chop | vt. & n. | 切,砍 & 切,砍;帶骨的肉塊 | Workers were busy chopping down trees in the forest. | 工人正在樹林裡忙著砍樹。
+slice | n. & vt. | 一片 & 削,切 | Mom sliced some onions and dumped them into the cooking pot. | 媽媽切了一些洋蔥然後丟進鍋裡。
+circus | n. | 馬戲團 | Sammy was so happy when her father promised to take her to the circus on Saturday night. | 爸爸答應星期六晚上帶她去看馬戲團表演時,珊米高興極了。
+clinic | n. | 診所 | Have you made an appointment with the local clinic? | 你有沒有跟當地那家診所先預約看診?
+stool | n. | 凳子;高腳椅 | Roger sat on the bar stool drinking beer and talking to the bartender. | 羅傑坐在酒館高腳椅上,邊喝酒邊跟酒保聊天。
+zipper | n. & vt. | 拉鍊 & 拉上拉鍊（= zip） | The zipper of the jacket I just bought is not working. What a piece of junk! | 這件夾克的拉鍊剛買就壞掉。真是爛貨!
+cable | n. | 電纜 | We have to pay to watch cable TV. | 我們得付費才能收看有線電視。
+cart | n. | 手推車;（馬、牛等動物拉的）貨運車 | The cart was full of fruit and vegetables. | 手推車上滿是蔬果。
+@unit 22 Unit 22
+bravery | n. | 勇敢 | Peter’s bravery and loyalty led him to complete the mission. | 彼得的勇氣和忠誠促使他完成這項任務。
+cradle | n. & vt. | 搖籃;發源地 & 輕抱 | Cathy cradled the baby in her arms as she fed it. | 凱西把小寶寶抱在懷裡餵他牛奶。
+dam | n. & vt. | 水壩 & 在（河上）築壩攔水 | The government decided to dam the river to prevent further floods. | 政府決定在河上築壩攔水,以防止再有洪水氾濫。
+darling | n. & a. | 親愛的（對情人或配偶的暱稱） & 可愛的 | Oh my darling! How I have missed you! | 噢,親愛的!我真是想死你了!
+deepen | vt. & vi. | （使）變深;（使）強烈 | The expert suggested that we deepen the river to prevent flooding. | 該專家建議我們把河加深以防水災。
+dime | n. | （美金）一角（硬幣） | A dime is worth one tenth of a United States dollar. | 美金一角值十分之一美元。
+dip | vt. & vi. & n. | 浸泡 & 沉下,下降 & 游泳（一會兒）;下跌;蘸醬 | Mary dipped her handkerchief in soapy water and gently washed it. | 瑪莉把手帕浸在肥皂水裡,輕柔地洗滌。
+arrest | n. & vt. | 逮捕 | The young boy was arrested for robbing the bank. | 這小子因搶銀行被逮捕。
+erase | vt. | 擦掉,消除 | John helped his teacher erase the blackboard after class. | 約翰下課後幫老師擦黑板。
+fancy | n. & a. & vt. | 愛好;想像力 & 別緻的 & 想要/做;想像 | Tom has a fancy for spicy Mexican food. | 湯姆喜歡吃味道重的墨西哥食物。
+fare | n. | 交通費 | How much is the bus fare from New York to Washington D.C.? | 從紐約到華府坐公車車費是多少錢?
+flock | n. & vi. | （羊）群;群眾 & （成群）聚集 | I see a flock of sheep on the hillside. | 我看到山坡上有一群綿羊。
+pint | n. | 品脫,一品脫的量 | Lee accidentally spilled about 10 pints of cream on the ground. | 小李一不小心把約十品脫的奶油打翻在地上。
+gasoline | n. | 汽油（常縮寫成 gas） | We ran out of gasoline while in the middle of nowhere. | 我們在荒郊野外時汽車沒油了。
+grocery | n. | 食品雜貨（常用複數） | I need to pick up some groceries on my way home. | 我回家時要順道買些食品雜貨。
+stadium | n. | 體育場 | The concert will be held in a large stadium. | 演唱會將於一座大型運動場舉行。
+helmet | n. | 頭盔;安全帽 | Always wear a helmet when you ride a motorcycle. | 騎乘機車一定要戴安全帽。
+hometown | n. | 故鄉;家鄉 | William Shakespeare’s memorial is located in his hometown. | 莎士比亞紀念館蓋在莎翁的故鄉。
+honesty | n. | 誠實 | John has won my respect not because of his competence but because of his honesty. | 約翰贏得我的尊敬不是因為他有能力,而是因為他誠實。
+jewel | n. | 寶石,珠寶;可貴的東西 | The billionaire keeps most of his jewels in the bank lest they should be stolen. | 因深怕被竊,那個億萬富翁把大部分的珠寶放在銀行裡。
+junk | n. & vt. | 垃圾,廢物 & 丟棄（廢棄物品） | Marty decided to junk his old car and get a new one. | 馬蒂決定丟掉舊車,然後買輛新車。
+litter | n. & vt. & vi. | 垃圾;一窩（剛生下來的小動物,如狗、貓等） & 把…弄亂 & 亂丟垃圾 | Don’t litter, or you’ll be fined. | 別亂丟垃圾,否則你會被罰款。
+lifetime | n. & a. | 一生 & 終生的 | Russell married three times in his lifetime. | 羅素一生中結過三次婚。
+mall | n. | 大型購物中心 | I usually hang around at the mall with friends on weekends. | 我週末通常和朋友在購物中心閒晃。
+marvelous | a. | 不可思議的,了不起的（= marvellous〔英〕） | John is famous for his marvelous achievements in computer science. | 約翰因為在電腦科學方面有了不起的成就而聞名。
+merry | a. | 愉快的 | The park was full of smiling parents and merry children. | 整個公園都是笑容滿面的父母與高興的小朋友。
+queer | a. | 古怪的 | Last night, I heard a queer noise coming from the basement. | 昨晚我聽見地下室傳來奇怪的噪音。
+voter | n. | 選民 | The voters lined up at the polling station to get the ballots. | 選民在投票所排隊領取選票。
+underwear | n. | 內衣 | When Jack opened his suitcase, he realized that he’d forgotten to pack his underwear. | 傑克打開手提箱時,他才意識到他忘記把內衣放進去了。
+trumpet | n. | 小號 | Roger is a talented trumpet player. | 羅傑是個很有天分的小號手。
+tower | n. | 塔 | The tower is about 100 meters high. | 這座塔約有一百公尺高。
+tangerine | n. | 橘子 | What’s the difference between an orange and a tangerine? | 柳橙和橘子的差別是什麼?
+surround | vt. | 環繞 | All the classmates surrounded Tom, praising him for his musical talent at the concert. | 所有班上同學都圍繞著湯姆,讚美他在演唱會所展現的音樂天賦。
+snap | vt. & n. | （啪擦一聲）折斷;快速拍攝 & （啪擦一聲）折斷;快照 | It’s really impolite for you to snap your fingers at a waiter. | 對服務生彈指是件很沒禮貌的事。
+@unit 23 Unit 23
+microphone | n. | 麥克風（= mike） | Speak into the microphone so everyone can hear you. | 對著麥克風講話這樣大家才可以聽得到。
+microwave | n. & vt. | 微波爐 & 以微波爐烹調 | Before we start to watch the movie, I’d like to microwave some popcorn. | 我們開始看電影前,我想先用微波爐弄點爆米花。
+nap | vi. & n. | 打瞌睡 & 打盹,小睡 | Grandfather napped in the armchair while the TV was still on. | 爺爺在單人座沙發上打起瞌睡,而電視還開著。
+necktie | n. | 領帶 | You are required to wear a necktie if you want to get into that restaurant. | 要進入那間餐廳,你得繫領帶才行。
+pal | n. | 夥伴,哥兒們（口語） | Susan has several pen pals, some of whom she has known for ages but has never met in person. | 蘇珊有幾個筆友,其中有的認識很多年了,但從沒實際見過面。
+parcel | n. & vt. | 包裹〔英〕 & 分配（與介詞 out 並用） | Please take this parcel to the post office and have it sent immediately. | 請把這個包裹拿到郵局立刻把它寄掉。
+passport | n. | 護照 | You have to present your passport as you go through customs. | 你出入海關必須出示護照。
+pity | n. & vt. | 同情;可惜,遺憾 & 同情,憐憫 | We pitied the boy who lost his parents. | 我們很同情那個失去雙親的男孩。
+pollute | vt. | 汙染 | The exhaust from our cars pollutes the air and causes asthma in children. | 我們汽車排放的廢氣會汙染空氣,使幼童罹患氣喘。
+rot | vt. & vi. & n. | 使腐敗 & 腐化 & 腐爛;腐敗 | Sweets will rot your teeth if you eat too many of them. | 如果你吃太多甜食,可是會蛀牙的。
+rust | n. & vt. & vi. | 鏽,銹 & 使生鏽 & 生鏽;荒廢 | The old bike is covered with a lot of rust. | 這輛老舊的腳踏車上生滿了鏽。
+sack | n. | 大袋子 | Eric got the sack for stealing money from the company. | 艾瑞克因為偷公司的錢被開除了。
+shampoo | n. & vt. | 洗髮精 & 用洗髮精洗髮 | You should buy a special kind of shampoo for your damaged hair. | 你應該買受損髮質專用的洗髮精。
+shepherd | n. | 牧羊人 | The young shepherd led a flock of sheep up the hill. | 那個年輕的牧羊人把一群羊帶到山坡上。
+slippery | a. | 滑溜溜的 | Be careful! The sidewalk is slippery. | 小心!人行道很滑。
+sorrow | n. | 悲傷 | To our great sorrow, the doctor said Edward has only another five months to live. | 令我們很難過的是,醫生說愛德華只剩五個月可活。
+spy | n. & vi. | 間諜 & 偵察（與介詞 on 並用） | The spy was caught providing information to the enemy. | 這名間諜在提供情報給敵方時被逮到。
+tease | vt. | 揶揄 | I couldn’t help getting angry when I found out John was teasing me. | 我發現約翰在揶揄我時,就忍不住生氣了。
+tender | a. | 溫柔的;（年紀）稚嫩的 | The tender look my mother gave made me smile. | 我媽媽溫柔的眼神讓我笑了。
+trunk | n. | 樹幹;（汽車）後行李箱;象鼻 | An elephant’s trunk is flexible, and is used to drink and eat. | 象鼻極富彈性,大象用它來喝水及進食。
+tutor | n. & vt. | 家庭教師 & 教導;給…當家庭教師 | John’s parents are looking for a private tutor to help him with his English. | 約翰的父母正在找私人家教來幫助他學英文。
+wax | n. & vt. | 蠟 & 打蠟 | Father reminded me to wax his car after I finished washing it. | 老爸提醒我車子洗完後要記得打蠟。
+web | n. | 全球資訊網（字首大寫）（= the World Wide Web）;蜘蛛網 | The spider sits back and waits for its prey on the web. | 蜘蛛會在蜘蛛網上坐等獵物上門。
+bulb | n. | 電燈泡（= light bulb） | This light bulb gives off purple light, which is creepy. | 這個燈泡會發出紫色的光,令人毛骨悚然。
+mist | n. & vt. | 薄霧 & 使蒙上薄霧（與介詞 up 並用） | Because of the mist, we didn’t have a clear view of the mountains. | 我們因為霧氣而看不清楚山景。
+organic | a. | 有機的 | More and more people are eating organic food for the sake of their health. | 為了健康的緣故,吃有機食物的人越來越多了。
+palm | n. | 手掌;棕櫚（樹） | John gripped the coins tightly in his palm. | 約翰把這些錢幣緊緊地握在掌中。
+pat | vt. & n. | 輕拍 | Stop patting me on the head. I have had enough of it. | 別再拍我的頭,我受夠了。
+learning | n. | 學識 | Professor Koss is a man of great learning. | 寇斯教授是一個博學的人。
+kingdom | n. | 王國 | The king ruled the kingdom for 50 years. | 那位國王統治那個王國有五十年之久。
+industrial | a. | 工業的 | That area of the country is industrial rather than agricultural. | 該國那個地區是工業區而非農業區。
+humid | a. | 溼氣重的 | In the summer, the weather is generally hot and humid. | 夏季時,天氣通常又熱又潮溼。
+rectangle | n. | 長方形 | The table is in the shape of a rectangle. | 這個餐桌是長方形的。
+scarce | a. | 稀少的 | Natural resources, such as timber and oil, are becoming scarce. | 像木材和石油等這類的天然資源正日漸稀少。
+silk | n. | 絲 | Jessica wore a blue silk dress to the wedding party. | 潔西卡穿一件藍色絲質洋裝參加結婚派對。
+slope | n. | 斜坡;山坡 | It is difficult to ride a small motorcycle up a steep slope. | 沿著陡坡騎摩托車是很困難的一件事。
+swan | n. | 天鵝 | To everyone’s surprise, the ugly duckling has grown up into a beautiful swan. | 令大家驚奇的是,那隻醜小鴨已經長大變成了一隻漂亮的天鵝。
+log | n. & vt. | 圓木 & 伐（木）,砍（樹） | Dad slept like a log and I couldn’t wake him up. | 老爸睡得很沉,我叫不醒。
+@unit 24 Unit 24
+chimney | n. | 煙囪 | Charlie smoked like a chimney all night, worrying about his missing daughter. | 查理整晚菸抽個不停,擔心他失蹤的女兒。
+clip | n. & vt. | 迴紋針,紙夾 & 夾住;剪去,修剪 | I need some clips to hold these papers together. | 我需要一些迴紋針/紙夾把這些文件夾在一起。
+countable | a. | 可數的 | The word dog is a countable noun, whereas the word water is an uncountable noun. | 狗這個字是可數名詞,而水這個字則是不可數名詞。
+dearly | adv. | 非常;昂貴地,付出很大代價地 | Henry loves his family dearly. He is willing to do anything for them. | 亨利非常愛他的家人。他願意為他們做任何事。
+energetic | a. | 精力充沛的 | Modern women are energetic, ambitious and, most of all, persistent in the pursuit of their goals. | 現代女性有活力,有雄心,而且最重要的是,有毅力追求自己的目標。
+fairy | n. & a. | 妖精,仙子 & 妖精（似）的,仙子（似）的 | Children love to hear fairy tales. | 孩子們喜歡聽童話故事。
+fireworks | n. | 煙火（恆用複數） | Last night’s fireworks were really impressive. | 昨晚的煙火秀真讓人印象深刻。
+greenhouse | n. | 溫室 | The greenhouse effect is raising ocean temperatures worldwide. | 溫室效應使得全球海洋持續升溫。
+housekeeper | n. | 管家;家庭主婦 | Since you are so busy, you should hire a housekeeper to take care of your house. | 既然你這麼忙碌,你應該要僱用一名管家照顧你的房子。
+hairdresser | n. | 美髮師 | A hairdresser is one whose job is to cut, style, and color people’s hair. | 美髮師的工作就是為人剪髮、做造型及染髮。
+hatch | vi. & vt. & n. | 孵（蛋） & 祕密擬定 & （飛機、船等的）艙口,艙門 | The hen is sitting on the eggs waiting for them to hatch. | 母雞正坐在蛋上孵這些蛋。
+hug | n. & vt. | 擁抱 | Dan’s parents hugged him as soon as he returned home after several years’ traveling in Asia. | 丹在亞洲旅行多年之後,一回到家,他的父母便立刻擁抱他。
+kangaroo | n. | 袋鼠 | Many tourists have been attacked by wild kangaroos recently. | 近來有許多遊客遭到野生袋鼠攻擊。
+keyboard | n. | （電腦、樂器）鍵盤 | This computer keyboard is designed to reduce wrist strain. | 這組電腦鍵盤是專門為減少手腕壓力所設計的。
+kit | n. | 成套工具 | When you’re at home, it’s always a good idea to have a first-aid kit handy in case of emergency. | 你在家裡隨時都要準備好急救箱以備緊急之需,這種作法一向是個好點子。
+lace | n. & vi. | 蕾絲,花邊;鞋帶（可數,等於 shoelace） & 用花邊等裝飾 | Be careful! Your laces are undone. | 小心點!你的鞋帶沒綁好。
+leak | vi. & n. | 漏（水、油、瓦斯等） | Oil was leaking out of the truck. | 那輛卡車正在漏油。
+scrub | vt. & n. | 用力擦 & 擦洗,擦淨（恆為單數） | Julie was busy scrubbing the floor while her husband prepared dinner. | 茱莉忙著刷洗地板,而老公則在煮晚餐。
+scarf | n. | 圍巾 | The scarf you’re wearing looks great. Where did you get it? | 你戴的這條圍巾真好看。哪兒買的?
+pearl | n. | 珍珠 | I bought this pearl necklace at a bargain price. | 我用很便宜的價錢買到了這串珍珠項鍊。
+poster | n. | 海報 | Mary put up a poster of Madonna on the wall. | 瑪莉在牆上貼上瑪丹娜的海報。
+sausage | n. | 香腸 | This restaurant is famous for its German sausages and beer. | 這家餐廳以它的德國香腸和啤酒聞名。
+shovel | n. & vt. | 鏟子 & 鏟（雪） | John used a shovel to shovel the snow away from his front door. | 約翰用鏟子把前門的積雪剷除。
+spice | n. & vt. | 香料;情趣,風味 & 加香料於…;為…增添趣味（與介詞 up 並用） | The chef told Peter that he could add some spices to his foods. | 廚師告訴彼得可以在食物中添加一些香料。
+starve | vt. & vi. | 使飢餓 & 挨餓 | These poor kids are starving to death. Do you have any food? | 這些可憐的孩子餓壞了。你有什麼吃的嗎?
+sting | vt. & n. | 刺,螫,叮 & 螫針;刺;螫傷處〔英〕 | Stay away from the bees. They might sting you. | 離那些蜜蜂遠一點。牠們可能會螫你。
+tame | a. & vt. | 溫馴的 & 馴服 | It takes skill and a lot of energy to tame a wild horse. | 馴服野馬需要技巧和充沛的體力。
+thirst | n. & vi. | 口渴;渴望 & 渴望 | I need a glass of water to quench my thirst. | 我需要一杯水止渴。
+tow | vt. & n. | 拖,拉 & 拖,拉;牽引 | All illegally parked cars are to be towed away. | 違規停車的車輛全部要被拖吊。
+vase | n. | 花瓶 | I bumped into a table and broke a vase. | 我撞到桌子,打破了一個花瓶。
+lollipop | n. | 棒棒糖 | You should brush your teeth after eating the lollipop, Johnny. | 強尼,吃完棒棒糖後應該要去刷牙。
+teenage | a. | 青少年的（= teenaged） | My teenage daughter loves rock ’n’ roll. | 我正值青春期的女兒熱愛搖滾樂。
+tank | n. | 坦克車;槽;油箱 | The tank smashed through the building at a high speed. | 坦克車以高速衝進大樓。
+bacteria | n. | 細菌（複數） | Handrails are covered with bacteria. | 扶手上都是細菌。
+bay | n. | 海灣 | Polly lives in a beautiful mansion overlooking the bay. | 波莉住在一棟美麗的豪宅,可以俯瞰整個海灣。

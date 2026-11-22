@@ -6,7 +6,7 @@ Learning forms: **選擇題 + 拼字** (no flashcards) and **克漏字** (短文
 Reply to the teacher in Traditional Chinese; keep customary English terms (push, repo, commit, VERSION, PWA, FSRS …) in English.
 
 ## Status
-- Published: repo `shuanmaker-web/Book-3` (public), GitHub Pages → https://shuanmaker-web.github.io/Book-3/ (first push 2026-10-24). `sw.js` VERSION is now v2 (progress-page bank switch) — bump again for every change students load.
+- Published: repo `shuanmaker-web/Book-3` (public), GitHub Pages → https://shuanmaker-web.github.io/Book-3/ (first push 2026-10-24). `sw.js` VERSION is now v15 — bump again for every change students load.
 - The teacher will check the yellow-word glosses (the ones written by Claude) **after the first push** — keep them listed for review.
 - Name Book3; app icons = Vocaboo's (as requested). **Brand:** the Book3 logo (`icons/logo.png`: lavender "Book" + lime "3" + stars,
   transparent PNG) replaces every "Book3" text in the UI (home hero, settings footer, loading placeholder). Opening the app shows a
@@ -102,4 +102,8 @@ Progress (FSRS cards, answers, backups) lives in each student's own phone Indexe
   `saving/savings` (spelling accepts either). Unit 19's unnumbered `collar` (right after `sleeve` in the PDF) is included.
 - `leisure` 中文 corrected to 「閒暇,空閒時間」 (PDF printed 空間時間; teacher approved). Source quirks kept as-is: the `export` example was changed (teacher's OK) from 「…export to Saudi Arabia」 to 「Oil is the major export of Saudi Arabia.」 because the original direction made no sense; the headers say
   1701–1733 / 1801–1826 / 1901–1935 / 2001–2035 but the lists have 45 / 43 / 38+1 / 33 entries.
-- New 核單 units go **after** Unit 20 in `words.txt` (sorted by unit number on build). Existing ids stay stable.
+- **Unit 21–24 (added 2026-11-22, 140 words)** were transcribed from the teacher's **textbook photos** (not PDFs): numbered headwords only
+  (unnumbered sub-entries like baggage / quart / jewelry are NOT included — teacher's decision); pos, 中文, example and 例句中文 copied from the book;
+  when a word has several examples Claude picked one. `bravery`'s example was partly hidden by a folded page — "led him to" was filled in from the
+  Chinese, teacher to check. 132 cloze questions (skipped: countable, hairdresser, shovel — answer/family word already in the sentence).
+- New 核單 units go **after** Unit 24 in `words.txt` (sorted by unit number on build). Existing ids stay stable.
