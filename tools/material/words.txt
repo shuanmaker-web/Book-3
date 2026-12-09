@@ -1,4 +1,4 @@
-# Book3 單字表 — 資料來源:教材照片(單字庫「龍騰」Lesson 4–7、Review 2)。
+# Book3 單字表 — 資料來源:教材照片(單字庫「龍騰」Lesson 4–7、Review 2)。Lesson 7 的 telltale 有底線、沒印中文 → 中文由 Claude 補寫,請老師審閱。
 # 教材順序:Lesson 1、2、3、Review 1、Lesson 4、5、6、Review 2 …。單元數字只決定排序:Lesson N 用 N,Review 用小數卡在兩課之間
 #   (Review 1 = @unit 3.5 Review 1、Review 2 = @unit 6.5 Review 2),App 上顯示 Review 1 / Review 2。
 # 同一個字在不同課重複出現時,每一課都各收一筆(各有自己的例句與進度卡;id 會加 -uN)。
@@ -400,6 +400,7 @@ account for | phr. | (數量上)占… | The theory that spoken words account fo
 psychology | n. | 心理學 | This was first proposed by Dr. Albert Mehrabian, a famous psychology professor.
 demonstrate | v. | 表達 | According to his studies, we achieve about 55% of our emotional communication with our bodies, for they typically demonstrate our true feelings and what we're actually thinking.
 interpret | v. | 理解;詮釋 | Therefore, understanding people's body language is an important ability to help us better interpret others' messages.
+telltale | adj. | 洩露內情的;暴露真相的 | When people are lying, there are usually three telltale signs: making stiff body movements, touching or scratching themselves, and making eye movements.
 stiff | adj. | 僵硬的 | When people are lying, there are usually three telltale signs: making stiff body movements, touching or scratching themselves, and making eye movements.
 scratch | v. | 搔抓 | When people are lying, there are usually three telltale signs: making stiff body movements, touching or scratching themselves, and making eye movements.
 exhibit | v. | 表現;表露 | Typically, liars exhibit fewer arm and hand gestures.

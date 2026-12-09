@@ -715,6 +715,7 @@ S | By understanding the signals that people send out with their body language, 
 S | By understanding the signals that people send out with their body language, we may interact in a more ______ way with our fellow human beings. | meaning | meaningfully | meantime | meaningful | D | 有意義的;重要的
 S | By understanding the signals that people send out with their body language, we may interact in a more meaningful way with our ______ human beings. | fellow | follow | fellowship | fallow | A | 同伴的;同事的
 S | ______, we can do it without even saying a single word! | First of all | Best of all | All of a sudden | In all | B | 最棒地
+S | When people are lying, there are usually three ______ signs: making stiff body movements, touching or scratching themselves, and making eye movements. | tropical | tolerant | talkative | telltale | D | 洩露內情的;暴露真相的
 @bank 核單
 @unit 17
 S | My grandmother ______ me a warm scarf for the winter. | drowned | knitted | punched | postponed | B | 奶奶為我織了一條溫暖的圍巾過冬。(knit:（用毛線）針織)

@@ -6,7 +6,7 @@ Learning forms: **選擇題 + 拼字** (no flashcards) and **克漏字** (短文
 Reply to the teacher in Traditional Chinese; keep customary English terms (push, repo, commit, VERSION, PWA, FSRS …) in English.
 
 ## Status
-- Published: repo `shuanmaker-web/Book-3` (public), GitHub Pages → https://shuanmaker-web.github.io/Book-3/ (first push 2026-10-24). `sw.js` VERSION is now v16 — bump again for every change students load.
+- Published: repo `shuanmaker-web/Book-3` (public), GitHub Pages → https://shuanmaker-web.github.io/Book-3/ (first push 2026-10-24). `sw.js` VERSION is now v17 — bump again for every change students load.
 - The teacher will check the yellow-word glosses (the ones written by Claude) **after the first push** — keep them listed for review.
 - Name Book3; app icons = Vocaboo's (as requested). **Brand:** the Book3 logo (`icons/logo.png`: lavender "Book" + lime "3" + stars,
   transparent PNG) replaces every "Book3" text in the UI (home hero, settings footer, loading placeholder). Opening the app shows a
