@@ -1,4 +1,4 @@
-# Book3 單字表 — 資料來源:教材照片(單字庫「龍騰」Lesson 4–6、Review 2)。
+# Book3 單字表 — 資料來源:教材照片(單字庫「龍騰」Lesson 4–7、Review 2)。
 # 教材順序:Lesson 1、2、3、Review 1、Lesson 4、5、6、Review 2 …。單元數字只決定排序:Lesson N 用 N,Review 用小數卡在兩課之間
 #   (Review 1 = @unit 3.5 Review 1、Review 2 = @unit 6.5 Review 2),App 上顯示 Review 1 / Review 2。
 # 同一個字在不同課重複出現時,每一課都各收一筆(各有自己的例句與進度卡;id 會加 -uN)。
@@ -394,6 +394,37 @@ inevitable | adj. | 無法避免的 | With the disappearance of these buzzing cr
 deserve | v. | 應得 | Tiny but important, these insects deserve credit for allowing life to thrive on this planet.
 credit | n. | 讚揚;功勞 | Tiny but important, these insects deserve credit for allowing life to thrive on this planet.
 thrive | v. | 蓬勃發展 | Tiny but important, these insects deserve credit for allowing life to thrive on this planet.
+@unit 7
+theory | n. | 學說;理論 | The theory that spoken words account for only about seven percent of communication involving emotions may surprise many people.
+account for | phr. | (數量上)占… | The theory that spoken words account for only about seven percent of communication involving emotions may surprise many people.
+psychology | n. | 心理學 | This was first proposed by Dr. Albert Mehrabian, a famous psychology professor.
+demonstrate | v. | 表達 | According to his studies, we achieve about 55% of our emotional communication with our bodies, for they typically demonstrate our true feelings and what we're actually thinking.
+interpret | v. | 理解;詮釋 | Therefore, understanding people's body language is an important ability to help us better interpret others' messages.
+stiff | adj. | 僵硬的 | When people are lying, there are usually three telltale signs: making stiff body movements, touching or scratching themselves, and making eye movements.
+scratch | v. | 搔抓 | When people are lying, there are usually three telltale signs: making stiff body movements, touching or scratching themselves, and making eye movements.
+exhibit | v. | 表現;表露 | Typically, liars exhibit fewer arm and hand gestures.
+gesture | n. | 手勢;姿勢 | Typically, liars exhibit fewer arm and hand gestures.
+moreover | adv. | 此外 | Moreover, liars often can't help but touch or scratch their faces, their necks, or behind their ears.
+conscious | adj. | 意識到;注意到 | They sometimes rub their eyes without being conscious of it as well.
+as well | phr. | 此外;也 | They sometimes rub their eyes without being conscious of it as well.
+observe | v. | 觀察 | Whether people are telling falsehoods or not can also be detected by observing how their eyes move as they speak.
+reverse | n. | 相反的情況或事物 | The reverse is true for left-handed people.
+significant | adj. | 重要的;顯著的 | Another significant type of telling body language is connected to love.
+in the case of | phr. | 關於;在…的情況下 | In the case of romantic feelings, people's bodies subconsciously provide an indication for someone to whom they are attracted.
+circumstance | n. | 條件;狀況 | Under the circumstances, their eyes do most of the "talking."
+under the circumstances | phr. | 在這種情況下 | Under the circumstances, their eyes do most of the "talking."
+initially | adv. | 起初 | Initially, they may glance at a person from a distance and for just slightly longer than normal.
+glance | v. | 匆匆一瞥 | Initially, they may glance at a person from a distance and for just slightly longer than normal.
+automatically | adv. | 無意識地;不假思索地 | Furthermore, they automatically track or repeat his or her actions without even knowing it.
+track | v. | 追蹤 | Furthermore, they automatically track or repeat his or her actions without even knowing it.
+follow suit | phr. | 照著做 | If he or she sits back, they will follow suit.
+aside from | phr. | 除了…之外 | Aside from copying behavior, they often can't help pointing their feet and shoulders toward the one they adore or standing closer to the object of their affection than to others.
+adore | v. | 愛慕;熱愛 | Aside from copying behavior, they often can't help pointing their feet and shoulders toward the one they adore or standing closer to the object of their affection than to others.
+affection | n. | 喜愛 | Aside from copying behavior, they often can't help pointing their feet and shoulders toward the one they adore or standing closer to the object of their affection than to others.
+interact | v. | 互動;交流 | By understanding the signals that people send out with their body language, we may interact in a more meaningful way with our fellow human beings.
+meaningful | adj. | 有意義的;重要的 | By understanding the signals that people send out with their body language, we may interact in a more meaningful way with our fellow human beings.
+fellow | adj. | 同伴的;同事的 | By understanding the signals that people send out with their body language, we may interact in a more meaningful way with our fellow human beings.
+best of all | phr. | 最棒地 | Best of all, we can do it without even saying a single word!
 
 @bank 核單
 @color #B9E732

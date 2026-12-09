@@ -633,6 +633,88 @@ S | Tiny but important, these insects ______ credit for allowing life to thrive 
 S | Tiny but important, these insects deserve ______ for allowing life to thrive on this planet. | carriage | chain | cabbage | credit | D | 讚揚;功勞
 S | Tiny but important, these insects deserve credit for allowing life to ______ on this planet. | carry | assemble | escape | thrive | D | 蓬勃發展
 S | Strangely enough, there were neither dead bees ______ around nor any evidence of disease, predators, theft, or slaughter. | shrinking | daydreaming | lying | mocking | C | lie:躺;平放
+@unit 7
+@passage Bodies Speak Louder Than Words (1)
+The [1] that spoken words [2] only about seven percent of communication involving emotions may surprise many people. This was first proposed by Dr. Albert Mehrabian, a famous [3] professor. According to his studies, we achieve about 55% of our emotional communication with our bodies, for they typically [4] our true feelings and what we're actually thinking. Therefore, understanding people's body language is an important ability to help us better [5] others' messages.
+1 | theory | thread | therapy | throne | A | 學說;理論
+2 | call for | care for | account for | apply for | C | (數量上)占…
+3 | psychologist | psychological | psychologically | psychology | D | 心理學
+4 | demolish | demonstrate | dehydrate | deviate | B | 表達
+5 | interrupt | interfere | insert | interpret | D | 理解;詮釋
+@end
+@passage Bodies Speak Louder Than Words (2)
+Being able to read body language well is helpful in determining whether or not someone is telling the truth. When people are lying, there are usually three telltale signs: making [1] body movements, touching or [2] themselves, and making eye movements. Typically, liars [3] fewer arm and hand [4]. When they do make such [5], their movements are usually [6], and their hands tend to stay close to the body rather than move in an outward direction.
+1 | stuffy | stiff | sticky | steep | B | 僵硬的
+2 | scattering | screaming | scratching | sketching | C | scratch:搔抓
+3 | exhaust | exist | expire | exhibit | D | 表現;表露
+4 | guesses | guests | gestures | genres | C | gesture:手勢;姿勢
+5 | gestures | geese | gems | gyms | A | gesture:手勢;姿勢
+6 | stiffly | stiffen | stiffness | stiff | D | 僵硬的
+@end
+@passage Bodies Speak Louder Than Words (3)
+[1], liars often can't help but touch or [2] their faces, their necks, or behind their ears. They sometimes rub their eyes without being [3] of it [4]. Whether people are telling falsehoods or not can also be detected by [5] how their eyes move as they speak. When right-handed people say true things, their eyes move to their left. In contrast, when they are lying or being "creative" with the truth, their eyes tend to drift toward their right. The [6] is true for left-handed people.
+1 | Otherwise | Moreover | Instead | Hardly | B | 此外
+2 | scream | sketch | scratch | scatter | C | 搔抓
+3 | contagious | continuous | conscience | conscious | D | be conscious of:意識到;注意到
+4 | as well | as if | as though | as soon | A | 此外;也
+5 | obeying | obtaining | observing | objecting | C | observe:觀察
+6 | reverse | reserve | review | revenge | A | 相反的情況或事物
+@end
+@passage Bodies Speak Louder Than Words (4)
+Another [1] type of telling body language is connected to love. [2] romantic feelings, people's bodies subconsciously provide an indication for someone to whom they are attracted. [3], their eyes do most of the "talking." [4], they may [5] at a person from a distance and for just slightly longer than normal. Afterward, they may look away and finally rest their eyes on him or her again for an even longer period.
+1 | significance | significant | signify | significantly | B | 重要的;顯著的
+2 | In the hands of | In the name of | In the case of | In the shape of | C | 關於;在…的情況下
+3 | Under the weather | Under the table | Under the sun | Under the circumstances | D | 在這種情況下
+4 | Internally | Initially | Intensely | Invisibly | B | 起初
+5 | glance | glow | glide | grant | A | 匆匆一瞥
+@end
+@passage Bodies Speak Louder Than Words (5)
+Furthermore, they [1] [2] or repeat his or her actions without even knowing it. If he or she sits back, they will [3]. If that person takes a sip of water, they will probably do the same. [4] copying behavior, they often can't help pointing their feet and shoulders toward the one they [5] or standing closer to the object of their [6] than to others.
+1 | automatic | automatically | automation | automobile | B | 無意識地;不假思索地
+2 | trick | trade | track | treat | C | 追蹤
+3 | pass out | follow up | stand out | follow suit | D | 照著做
+4 | Aside from | Ahead of | According to | Because of | A | 除了…之外
+5 | adopt | adapt | adore | admit | C | 愛慕;熱愛
+6 | infection | affection | election | injection | B | 喜愛
+@end
+@passage Bodies Speak Louder Than Words (6)
+All of the previously mentioned points reveal the idea that one of the best methods for interpreting people's thoughts and emotions is to pay attention to their body language. By understanding the signals that people send out with their body language, we may [1] in a more [2] way with our [3] human beings. [4], we can do it without even saying a single word!
+1 | interest | intend | interact | inspect | C | 互動;交流
+2 | meaning | meaningfully | meantime | meaningful | D | 有意義的;重要的
+3 | follow | fellow | fellowship | fallow | B | 同伴的;同事的
+4 | Best of all | First of all | All of a sudden | In all | A | 最棒地
+@end
+# --- 例句單句克漏字(單字表例句,隨機出題用)---
+S | The ______ that spoken words account for only about seven percent of communication involving emotions may surprise many people. | theory | thread | throne | therapy | A | 學說;理論
+S | The theory that spoken words ______ only about seven percent of communication involving emotions may surprise many people. | call for | account for | care for | apply for | B | (數量上)占…
+S | This was first proposed by Dr. Albert Mehrabian, a famous ______ professor. | psychologist | psychological | psychology | psychologically | C | 心理學
+S | According to his studies, we achieve about 55% of our emotional communication with our bodies, for they typically ______ our true feelings and what we're actually thinking. | demolish | dehydrate | deviate | demonstrate | D | 表達
+S | Therefore, understanding people's body language is an important ability to help us better ______ others' messages. | interpret | interrupt | interfere | insert | A | 理解;詮釋
+S | When people are lying, there are usually three telltale signs: making ______ body movements, touching or scratching themselves, and making eye movements. | stuffy | stiff | sticky | steep | B | 僵硬的
+S | When people are lying, there are usually three telltale signs: making stiff body movements, touching or ______ themselves, and making eye movements. | scattering | screaming | scratching | sketching | C | scratch:搔抓
+S | Typically, liars ______ fewer arm and hand gestures. | exhaust | exist | expire | exhibit | D | 表現;表露
+S | Typically, liars exhibit fewer arm and hand ______. | gestures | guesses | guests | genres | A | gesture:手勢;姿勢
+S | ______, liars often can't help but touch or scratch their faces, their necks, or behind their ears. | Morally | Moreover | Merely | Moderately | B | 此外
+S | They sometimes rub their eyes without being ______ of it as well. | conscience | contagious | conscious | continuous | C | be conscious of:意識到;注意到
+S | They sometimes rub their eyes without being conscious of it ______. | as if | as though | as soon | as well | D | 此外;也
+S | Whether people are telling falsehoods or not can also be detected by ______ how their eyes move as they speak. | observing | obeying | obtaining | objecting | A | observe:觀察
+S | The ______ is true for left-handed people. | reserve | reverse | review | revenge | B | 相反的情況或事物
+S | Another ______ type of telling body language is connected to love. | significance | signify | significant | significantly | C | 重要的;顯著的
+S | ______ romantic feelings, people's bodies subconsciously provide an indication for someone to whom they are attracted. | In the hands of | In the name of | In the shape of | In the case of | D | 關於;在…的情況下
+S | Under the ______, their eyes do most of the "talking." | circumstances | circulations | circles | circuits | A | circumstance:條件;狀況
+S | ______, their eyes do most of the "talking." | Under the weather | Under the circumstances | Under the table | Under the sun | B | 在這種情況下
+S | ______, they may glance at a person from a distance and for just slightly longer than normal. | Internally | Intensely | Initially | Invisibly | C | 起初
+S | Initially, they may ______ at a person from a distance and for just slightly longer than normal. | glow | glide | grant | glance | D | 匆匆一瞥
+S | Furthermore, they ______ track or repeat his or her actions without even knowing it. | automatically | automatic | automation | automobile | A | 無意識地;不假思索地
+S | Furthermore, they automatically ______ or repeat his or her actions without even knowing it. | trick | track | trade | treat | B | 追蹤
+S | If he or she sits back, they will ______. | pass out | follow up | follow suit | stand out | C | 照著做
+S | ______ copying behavior, they often can't help pointing their feet and shoulders toward the one they adore or standing closer to the object of their affection than to others. | Ahead of | According to | Because of | Aside from | D | 除了…之外
+S | Aside from copying behavior, they often can't help pointing their feet and shoulders toward the one they ______ or standing closer to the object of their affection than to others. | adore | adopt | adapt | admit | A | 愛慕;熱愛
+S | Aside from copying behavior, they often can't help pointing their feet and shoulders toward the one they adore or standing closer to the object of their ______ than to others. | infection | affection | election | injection | B | 喜愛
+S | By understanding the signals that people send out with their body language, we may ______ in a more meaningful way with our fellow human beings. | interest | intend | interact | inspect | C | 互動;交流
+S | By understanding the signals that people send out with their body language, we may interact in a more ______ way with our fellow human beings. | meaning | meaningfully | meantime | meaningful | D | 有意義的;重要的
+S | By understanding the signals that people send out with their body language, we may interact in a more meaningful way with our ______ human beings. | fellow | follow | fellowship | fallow | A | 同伴的;同事的
+S | ______, we can do it without even saying a single word! | First of all | Best of all | All of a sudden | In all | B | 最棒地
 @bank 核單
 @unit 17
 S | My grandmother ______ me a warm scarf for the winter. | drowned | knitted | punched | postponed | B | 奶奶為我織了一條溫暖的圍巾過冬。(knit:（用毛線）針織)
